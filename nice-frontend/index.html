@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+  <title>极简风景相册</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="navbar-inner">
+      <div class="logo">Scenic Album</div>
+      <nav class="nav-links">
+        <a href="#gallery">相册</a>
+        <a href="#about">说明</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <section id="hero" class="hero">
+      <div class="hero-content">
+        <h1>极简 · 风景相册</h1>
+        <p>精选三幅风景占位图，干净排版与柔和动效，适配手机与桌面浏览。</p>
+        <a href="#gallery" class="hero-cta">浏览相册</a>
+      </div>
+    </section>
+
+    <section id="gallery" class="gallery-section">
+      <div class="section-header">
+        <h2>风景相册</h2>
+        <p>将鼠标悬停在卡片上感受细腻的动效。</p>
+      </div>
+
+      <div class="card-grid">
+        <article class="photo-card">
+          <div class="card-image-wrapper">
+            <img src="https://picsum.photos/800/500?random=1" alt="蓝色山峦与云海风景" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <h3>清晨山峦</h3>
+            <p>柔和的蓝色与浅白雾气交织，勾勒出安静的清晨轮廓。</p>
+          </div>
+        </article>
+
+        <article class="photo-card">
+          <div class="card-image-wrapper">
+            <img src="https://picsum.photos/800/500?random=2" alt="海天一色的极简海面风景" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <h3>海天一线</h3>
+            <p>蓝白渐变的天空与海面相接，留白让视线在平静中慢慢舒展。</p>
+          </div>
+        </article>
+
+        <article class="photo-card">
+          <div class="card-image-wrapper">
+            <img src="https://picsum.photos/800/500?random=3" alt="远处城市与天空风景" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <h3>云上城市</h3>
+            <p>远处的城市与高空云层相映，透出一丝未来感与秩序之美。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="about-section">
+      <div class="section-header">
+        <h2>页面说明</h2>
+        <p>极简蓝白配色，柔和动效，轻量加载，自动适配不同尺寸屏幕。</p>
+      </div>
+      <div class="about-content">
+        <p>本相册页面采用纯前端实现，不依赖任何第三方框架，以简洁的结构与有限的色彩，强调内容本身的秩序感与呼吸感。</p>
+        <p>在桌面端使用多列卡片布局，在手机端自动切换为单列排版，避免横向滚动，保证阅读体验的连贯性。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>© <span id="year"></span> Scenic Album</span>
+      <span class="footer-meta">纯前端演示页面 · 由 picsum.photos 提供占位图</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
